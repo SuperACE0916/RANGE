@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!-- <meta charset="utf-8"> -->
+  <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
+  <!-- Replace the content tag with appropriate information -->
+  <!-- <meta name="FR-MHE Description" content="DESCRIPTION META TAG">
+  <meta property="og:title" content="SOCIAL MEDIA TITLE TAG"/>
+  <meta property="og:description" content="SOCIAL MEDIA DESCRIPTION TAG TAG"/>
+  <meta property="og:url" content="URL OF THE WEBSITE"/> -->
+  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
+  <!-- <meta property="og:image" content="static/image/SUCAS.jpg" />
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/> -->
+
+
+  <!-- <meta name="twitter:title" content="TWITTER BANNER TITLE META TAG">
+  <meta name="twitter:description" content="TWITTER BANNER DESCRIPTION META TAG"> -->
+  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
+  <!-- <meta name="twitter:image" content="static/images/your_twitter_banner_image.png">
+  <meta name="twitter:card" content="summary_large_image"> -->
+  <!-- Keywords for your paper to be indexed by-->
+  <!-- <meta name="keywords" content="KEYWORDS SHOULD BE PLACED HERE">
+  <meta name="viewport" content="width=device-width, initial-scale=1"> -->
+
+
+  <title>RANGE: Risk-Aware Navigation with Velocity Gating and Memory Enhancement in Densely Cluttered Environments</title>
+  <link rel="icon" type="image/x-icon" href="static/images/SUCAS.jpg">
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+  rel="stylesheet">
+
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+  <link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma-tooltip/dist/css/bulma-tooltip.min.css">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script src="static/js/bulma-carousel.min.js"></script>
+  <script src="static/js/bulma-slider.min.js"></script>
+  <script src="static/js/index.js"></script>
+  <script>
+  MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']]
+    },
+    svg: {
+      fontCache: 'global'
+    }
+  };
+  </script>
+  <script id="MathJax-script" async
+    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+  </script>
+</head>
+<body>
+
+
+
+
+
+<section class="hero is-fullheight hero-landing">
+  <div class="hero-video-wrap" aria-hidden="true">
+    <video playsinline muted loop preload="auto">
+      <source src="static/videos/RANGE_background_final_h264.mp4" type="video/mp4; codecs=avc1">
+    </video>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title publication-title">
+            <span class="hero-title-main">RANGE: Risk-Aware Navigation</span>
+            <span class="hero-title-sub">with Velocity Gating and Memory Enhancement</span>
+            <span class="hero-title-sub">in Densely Cluttered Environments</span>
+          </h1>
+
+          <div class="is-size-5 publication-authors landing-authors">
+            <!-- <span class="author-block">
+              Jiaheng Lu<sup>1</sup>, Jialang Cai<sup>1</sup>, Jinya Su<sup>1</sup>, <i>Senior Member, IEEE</i>, Shihua Li<sup>1</sup>, <i>IEEE Fellow</i> and Wen-Hua Chen<sup>2</sup>, <i>IEEE Fellow</i>
+            </span> -->
+            <span class="eql-cntrb">
+              <small><br> </small>
+            </span>
+            <!-- <span class="eql-cntrb">
+              <small><br>$^{1}$Jiaheng Lu, Jialang Cai, Jinya Su, and Shihua Li are with School of Automation, Key Laboratory of Measurement and Control of CSE, Ministry of Education, and Institute of Intelligent Unmanned Systems, Southeast University, Nanjing 210096, China.</small>
+            </span>
+            <span class="eql-cntrb">
+              <small><br>$^{2}$Wen-Hua Chen is with the Research Centre for Low Altitude Economy and the Department of Aeronautical and Aviation Engineering, The Hong Kong Polytechnic University, Hong Kong, China.</small>
+            </span> -->
+          </div>
+
+          <!-- <div class="publication-links landing-links"> -->
+            <!-- Video link -->
+            <!-- <span class="link-block">
+              <a href="https://drive.google.com/file/d/1_9suj7gR1jZv4sZuIEu-ig_0UwoQMnt0/view?usp=drive_link" target="_blank"
+                class="external-link button is-normal is-rounded is-dark">
+                <span class="icon">
+                  <i class="fas fa-video"></i>
+                </span>
+                <span>Video</span>
+              </a>
+            </span> -->
+
+            <!-- Code -->
+            <!-- <span class="link-block">
+              <a href="#"
+                onclick="return false;"
+                aria-disabled="true"
+                class="external-link button is-normal is-rounded is-dark has-tooltip-bottom"
+                data-tooltip="The code will be released upon acceptance of this work.">
+                <span class="icon">
+                  <i class="fab fa-github"></i>
+                </span>
+                <span>Code</span>
+              </a>
+            </span>
+          </div> -->
+
+          <p class="landing-scroll-hint">Scroll to explore experiments and results</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<section class="hero is-fullheight hero-landing">
+  <div class="hero-video-wrap" aria-hidden="true">
+    <video playsinline muted loop preload="auto">
+      <source src="static/videos/RANGE_dense_demo_h264.mp4" type="video/mp4; codecs=avc1">
+    </video>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title publication-title">
+            <!-- <span class="hero-title-main">RANGE: Risk-Aware Navigation</span> -->
+            <!-- <span class="hero-title-sub">with Velocity Gating and Memory Enhancement</span> -->
+            <!-- <span class="hero-title-sub">in Densely Cluttered Environments</span> -->
+          </h1>
+          <!-- <p class="landing-tagline">
+            Fast and robust state estimation for disturbance-rich quadrotor flight.
+          </p> -->
+
+          <!-- <div class="is-size-5 publication-authors landing-authors">
+            <span class="author-block">
+              Jiaheng Lu<sup>1</sup>, Jialang Cai<sup>1</sup>, Jinya Su<sup>1</sup>, <i>Senior Member, IEEE</i>, Shihua Li<sup>1</sup>, <i>IEEE Fellow</i> and Wen-Hua Chen<sup>2</sup>, <i>IEEE Fellow</i>
+            </span>
+            <span class="eql-cntrb">
+              <small><br> </small>
+            </span>
+          </div> -->
+
+
+          <!-- <p class="landing-scroll-hint">Scroll to explore experiments and results</p> -->
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Real and Sim Demo -->
+<section class="hero is-small is-light range-top-videos">
+  <div class="hero-body">
+    <div class="container">
+      <div class="columns is-vcentered">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <h2 class="title is-3 range-top-videos-title">Real-World Experiment</h2>
+          <a class="publication-video youtube-video-button" href="https://youtu.be/z3VV9DqO5i8" target="_blank" rel="noopener noreferrer" aria-label="Watch Real-World Experiment on YouTube">
+            <img src="static/images/RANGE_real_youtube_cover.jpg" alt="Real-World Experiment">
+            <span class="youtube-play-button" aria-hidden="true">
+              <i class="fab fa-youtube"></i>
+            </span>
+          </a>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <h2 class="title is-3 range-top-videos-title">Simulation Demo</h2>
+          <a class="publication-video youtube-video-button" href="https://youtu.be/wRzi2iiezXA" target="_blank" rel="noopener noreferrer" aria-label="Watch Simulation Demo on YouTube">
+            <img src="static/images/RANGE_sim_youtube_cover.jpg" alt="Simulation Demo">
+            <span class="youtube-play-button" aria-hidden="true">
+              <i class="fab fa-youtube"></i>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Paper abstract -->
+<section class="section hero is-light abstract-section">
+  <div class="container">
+    <div class="columns is-centered has-text-centered">
+      <div class="column">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified" style="line-height: 1.7;">
+          <p>
+            High-speed quadrupedal navigation in densely cluttered environments remains a major challenge due to limited reaction time, partial observability, perception latency, and sim-to-real discrepancies. Existing approaches typically improve agility or safety in isolation: they either remain overly conservative in cluttered scenes, or rely on instantaneous observations that are prone to excessive forward speed and blind-side collisions. In this work, we present <strong>RANGE</strong>, an integrated perception-locomotion framework for agile and robust quadrupedal navigation in dense clutter. The central idea is to couple <em>proactive speed regulation</em> with <em>short-horizon memory-based correction</em>. First, we introduce a <em>Risk-Aware Velocity Gating</em> (RAVG) module that estimates local future-state risk through policy-conditioned action-space sampling over both nominal and perturbed rollouts, and maps the resulting risk to an adaptive admissible speed threshold. This enables the robot to remain aggressive in open regions while slowing down smoothly and early in hazardous areas. Second, we propose a <em>Memory-Enhanced Action Correction</em> (MEC) module that augments the base agile policy with a bounded residual action conditioned on compact temporal features extracted from recent observation histories, thereby mitigating side and rear collisions caused by occlusion, limited field of view, and rapid viewpoint changes. Third, to support reliable onboard perception, we develop a two-stage LiDAR-supervised fine-tuning strategy for vision-based obstacle distance prediction, reducing the real-world average prediction error from 1.03 m to 0.46 m. Extensive simulation and real-world comparative experiments on a Unitree Go2 robot demonstrate that RANGE consistently improves both safety and traversal efficiency over strong baselines across dense static obstacles, dynamic obstacles, uneven outdoor terrain, and slippery indoor floors, while running fully onboard at 50 Hz with a Jetson Orin NX.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End paper abstract -->
+
+
+
+
+
+
+
+
+<!-- 1 -->
+
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2>
+
+      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
+        1. Basketball Court: Dense Static
+      </h3>
+
+      <div class="columns is-vcentered">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_bastketball_court_static_1_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_bastketball_court_static_2_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- 2 -->
+
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
+
+      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
+        2. Basketball Court: Dense Static and Dynamic
+      </h3>
+
+      <div class="columns is-vcentered">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_bastketball_court_static_dynamic_1_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_bastketball_court_static_dynamic_3_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+      </div>
+
+      <div class="columns is-vcentered" style="margin-top: 0.5rem;">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_bastketball_court_static_dynamic_5_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_bastketball_court_static_dynamic_2_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- 3 -->
+
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
+
+      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
+        3. Forest: Uneven Outdoor Terrains
+      </h3>
+
+      <div class="columns is-vcentered">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_forest_static_1_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_forest_static_2_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- 4 -->
+
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
+
+      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
+        4. Grass Paver: Dense Static
+      </h3>
+
+      <div class="columns is-vcentered">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_grass_static_1_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_grass_static_2_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- 5 -->
+
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
+
+      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
+        5. Slippery Floor: Dynamic Yoga Ball
+      </h3>
+
+      <div class="columns is-vcentered">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls preload="metadata" style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_slippery_floor_1_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls preload="metadata" style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_slippery_floor_2_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- 6 -->
+
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
+
+      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
+        6. Comparative Test I: Dense Static
+      </h3>
+
+      <div class="columns is-vcentered">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_1_1_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">RANGE: Success</p>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_1_2_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Success</p>
+        </div>
+
+      </div>
+
+      <div class="columns is-vcentered" style="margin-top: 0.5rem;">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_1_3_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">Agile: Collision</p>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_1_4_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">ABS: Collision</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- 7 -->
+ 
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
+
+      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
+        7. Comparative Test II: Large-scale static barrier
+      </h3>
+
+      <div class="columns is-vcentered">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_3_1_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">RANGE: Success</p>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_3_2_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Success</p>
+        </div>
+
+      </div>
+
+      <div class="columns is-vcentered" style="margin-top: 0.5rem;">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_3_3_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">Agile: Collision</p>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_3_4_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">ABS: Collision</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- 8 -->
+ 
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
+
+      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
+        8. Comparative Test III: Dynamic Yoga Ball
+      </h3>
+
+      <div class="columns is-vcentered">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_7_1_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">RANGE: Success</p>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_7_2_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Collision</p>
+        </div>
+
+      </div>
+
+      <div class="columns is-vcentered" style="margin-top: 0.5rem;">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_7_3_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">Agile: Collision</p>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_7_4_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">ABS: Collision</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- 9 -->
+ 
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
+
+      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
+        9. Comparative Test IV: Dense Static
+      </h3>
+
+      <div class="columns is-vcentered">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_8_1_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">RANGE: Success</p>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_8_2_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Success</p>
+        </div>
+
+      </div>
+
+      <div class="columns is-vcentered" style="margin-top: 0.5rem;">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_8_3_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">Agile: Collision</p>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_8_4_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">ABS: Collision</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+<!-- 10 -->
+ 
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
+
+      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
+        10. Comparative Test V: Dense Static and Dynamic
+      </h3>
+
+      <div class="columns is-vcentered">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_2_1_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Success</p>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_2_2_h264_fix.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Collision</p>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- 11 -->
+ 
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
+
+      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
+        11. Comparative Test VI: Dense Static and Dynamic
+      </h3>
+
+      <div class="columns is-vcentered">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_4_1_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Success</p>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_4_2_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Collision</p>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- 12 -->
+ 
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
+
+      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
+        12. Comparative Test VII: Uneven Outdoor Terrains
+      </h3>
+
+      <div class="columns is-vcentered">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_5_1_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Success</p>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_5_2_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Success</p>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- 13 -->
+ 
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
+
+      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
+        13. Comparative Test VIII: Dense Static
+      </h3>
+
+      <div class="columns is-vcentered">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_6_1_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">RANGE: Success</p>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_6_2_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">RANGE: Success</p>
+        </div>
+
+      </div>
+
+      <div class="columns is-vcentered" style="margin-top: 0.5rem;">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_6_3_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Success</p>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_6_4_h264.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Success</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- 14 -->
+ 
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <h2 class="title is-3" style="margin-left: 0rem;">Simulation Experiments</h2>
+
+      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
+        14. Comparative Test I: Extremely Dense Static
+      </h3>
+
+      <div class="columns is-vcentered">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_9_1.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">RANGE: 27 / 3 / 0 </p>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_9_2.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: 20 / 10 / 0</p>
+        </div>
+
+      </div>
+
+      <div class="columns is-vcentered" style="margin-top: 0.5rem;">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_9_3.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">Agile: 11 / 16 / 3</p>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_9_4.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">ABS: 2 / 6 / 22</p>
+        </div>
+      </div>
+
+      <p style="margin-top: -0.4rem; margin-bottom: 0.9rem; font-size: 0.95rem; color: #6b7280;">
+        *Note: a / b / c = Reach / Collision / Time out
+      </p>
+
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- 15 -->
+ 
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Simulation Experiments</h2> -->
+
+      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
+        15. Comparative Test II: Generally Dense Static
+      </h3>
+
+      <div class="columns is-vcentered">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_10_1.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">RANGE: 30 / 0 / 0 </p>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_10_2.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: 28 / 2 / 0</p>
+        </div>
+
+      </div>
+
+      <div class="columns is-vcentered" style="margin-top: 0.5rem;">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_10_3.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">Agile: 19 / 9 / 2</p>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/RANGE_comparative_test_10_4.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">ABS: 4 / 4 / 22</p>
+        </div>
+      </div>
+
+      <p style="margin-top: -0.4rem; margin-bottom: 0.9rem; font-size: 0.95rem; color: #6b7280;">
+        *Note: a / b / c = Reach / Collision / Time out
+      </p>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- 16 -->
+ 
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <h2 class="title is-3" style="margin-left: 0rem;">Failure Cases</h2>
+<!-- 
+      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
+        15. Comparative Test II: Generally Dense Static
+      </h3> -->
+
+      <div class="columns is-vcentered">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/Failure_case_1.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">Restricted spatial awareness</p>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/Failure_case_4.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">Restricted spatial awareness</p>
+        </div>
+
+      </div>
+
+      <div class="columns is-vcentered" style="margin-top: 0.5rem;">
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/Failure_case_3.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">Missing retreat reflex</p>
+        </div>
+
+        <div class="column is-6-desktop is-12-tablet has-text-centered">
+          <video loop muted playsinline controls style="width:100%; height:auto;">
+            <source src="static/videos/Failure_case_2.mp4" type="video/mp4; codecs=avc1">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 0.5rem; font-weight: 600;">Reduced perception reliability</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+<!--BibTex citation -->
+  <!-- <section class="section" id="BibTeX">
+    <div class="container is-max-desktop content">
+      <h2 class="title">BibTeX</h2>
+      <pre><code>BibTex Code Here</code></pre>
+    </div>
+</section> -->
+<!--End BibTex citation -->
+
+
+  <footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+
+          <p>
+            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+            You are free to borrow the source code of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
+            Commons Attribution-ShareAlike 4.0 International License</a>.
+          </p>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Statcounter tracking code -->
+  
+<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+
+    <!-- End of Statcounter Code -->
+  <script>
+    (function () {
+      const allVideos = Array.from(document.querySelectorAll("video"));
+      if (!allVideos.length) {
+        return;
+      }
+
+      const videos = allVideos.filter(function (video) {
+        return !video.hasAttribute("data-no-autoplay");
+      });
+      const visibleState = new WeakMap();
+      const maxAutoPlayVideos = 4;
+      const visibilityThreshold = 0.25;
+      const hasObserver = videos.length && "IntersectionObserver" in window;
+      let ticking = false;
+
+      function safePlay(video) {
+        const playPromise = video.play();
+        if (playPromise && typeof playPromise.catch === "function") {
+          playPromise.catch(function () {});
+        }
+      }
+
+      function updateVideoPlayback(video, shouldPlay) {
+        if (shouldPlay) {
+          if (video.paused) {
+            safePlay(video);
+          }
+          return;
+        }
+
+        if (!video.paused) {
+          video.pause();
+        }
+      }
+
+      function pauseAllVideos() {
+        allVideos.forEach(function (video) {
+          if (!video.paused) {
+            video.pause();
+          }
+        });
+      }
+
+      function getDistanceToViewportCenter(video) {
+        const rect = video.getBoundingClientRect();
+        const viewportWidth = window.innerWidth || document.documentElement.clientWidth;
+        const viewportHeight = window.innerHeight || document.documentElement.clientHeight;
+        const centerX = viewportWidth / 2;
+        const centerY = viewportHeight / 2;
+        const videoCenterX = rect.left + rect.width / 2;
+        const videoCenterY = rect.top + rect.height / 2;
+        const dx = videoCenterX - centerX;
+        const dy = videoCenterY - centerY;
+        return Math.sqrt(dx * dx + dy * dy);
+      }
+
+      function syncPlaybackByPriority() {
+        if (document.hidden || !videos.length) {
+          return;
+        }
+
+        const rankedVisibleVideos = videos
+          .filter(function (video) {
+            return Boolean(visibleState.get(video));
+          })
+          .sort(function (a, b) {
+            return getDistanceToViewportCenter(a) - getDistanceToViewportCenter(b);
+          });
+
+        const playSet = new Set(rankedVisibleVideos.slice(0, maxAutoPlayVideos));
+        videos.forEach(function (video) {
+          updateVideoPlayback(video, playSet.has(video));
+        });
+      }
+
+      function updateVisibilityStateFallback() {
+        const viewportHeight = window.innerHeight || document.documentElement.clientHeight;
+        videos.forEach(function (video) {
+          const rect = video.getBoundingClientRect();
+          const visiblePx = Math.min(rect.bottom, viewportHeight) - Math.max(rect.top, 0);
+          const visibleRatio = Math.max(0, visiblePx) / Math.max(rect.height, 1);
+          visibleState.set(video, visibleRatio >= visibilityThreshold);
+        });
+      }
+
+      function requestSync() {
+        if (ticking) {
+          return;
+        }
+
+        ticking = true;
+        window.requestAnimationFrame(function () {
+          if (!hasObserver) {
+            updateVisibilityStateFallback();
+          }
+          syncPlaybackByPriority();
+          ticking = false;
+        });
+      }
+
+      videos.forEach(function (video) {
+        visibleState.set(video, false);
+        video.pause();
+      });
+
+      if (hasObserver) {
+        const observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              const isVisible = entry.isIntersecting && entry.intersectionRatio >= visibilityThreshold;
+              visibleState.set(entry.target, isVisible);
+            });
+            requestSync();
+          },
+          { threshold: [0, visibilityThreshold, 0.5, 0.75, 1] }
+        );
+
+        videos.forEach(function (video) {
+          observer.observe(video);
+        });
+      }
+
+      if (videos.length) {
+        window.addEventListener("scroll", requestSync, { passive: true });
+        window.addEventListener("resize", requestSync);
+        requestSync();
+      }
+
+      document.addEventListener("visibilitychange", function () {
+        if (document.hidden) {
+          pauseAllVideos();
+          return;
+        }
+        requestSync();
+      });
+
+      window.addEventListener("pageshow", function () {
+        if (!document.hidden) {
+          requestSync();
+        }
+      });
+    })();
+  </script>
+
+  </body>
+  </html>
