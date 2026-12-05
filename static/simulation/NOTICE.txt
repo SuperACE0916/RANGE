@@ -1,0 +1,27 @@
+The Go2 physics model and articulated visual were converted from the Unitree
+go2_description URDF and meshes in ABS/training/legged_gym/resources/robots/go2.
+The source package identifies its license as BSD.
+https://github.com/unitreerobotics/go2_urdf
+
+revise.onnx contains the inference actor from
+go2_pos_rough_revise/261003-1631/model_10000.pt. Its ONNX metadata records
+the checkpoint SHA-256. The export and PyTorch comparison are in
+tools/export_revise.py in the RANGE website.
+
+offline-assets.js packages these resources for opening index.html directly
+from disk. After changing the simulator sources or model, regenerate it
+with python3 tools/package_offline.py and esbuild 0.25.12 on the PATH.
+
+Browser runtimes
+
+  MuJoCo WebAssembly, @mujoco/mujoco 3.6.1, Apache-2.0
+  https://github.com/google-deepmind/mujoco
+  See vendor/mj/LICENSE and vendor/mj/LICENSES_THIRD_PARTY.md.
+
+  ONNX Runtime Web 1.20.1, MIT
+  https://github.com/microsoft/onnxruntime
+  See vendor/ort/LICENSE and vendor/ort/ThirdPartyNotices.txt.
+
+  Three.js 0.161.0, MIT
+  https://github.com/mrdoob/three.js
+  See vendor/three/LICENSE.

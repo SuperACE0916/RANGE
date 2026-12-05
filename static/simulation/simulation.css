@@ -1,0 +1,243 @@
+.sim-wrap {
+  width: min(1200px, calc(100% - 4rem));
+  margin-inline: auto;
+}
+
+#interactive-simulation {
+  padding: 1.85rem 0 2.65rem;
+  background: #fff;
+  color: #252728;
+}
+
+.sim-heading {
+  display: grid;
+  gap: 0.8rem 2rem;
+  margin-bottom: 1.2rem;
+}
+
+.sim-intro { text-align: center; }
+
+.sim-heading h2 {
+  font-size: clamp(1.7rem, 3.5vw, 2.4rem);
+  font-weight: 730;
+  line-height: 1.13;
+  letter-spacing: -0.035em;
+}
+
+.sim-heading p {
+  margin-top: 0.55rem;
+  color: #555955;
+  line-height: 1.5;
+}
+
+.sim-obstacles {
+  display: grid;
+  justify-self: center;
+  gap: 0.32rem;
+  width: min(100%, 13.5rem);
+}
+
+.sim-obstacle-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+.sim-obstacle-range { margin-left: 0.35rem; color: #62655e; font-weight: normal; }
+.sim-obstacles output { font-variant-numeric: tabular-nums; }
+.sim-obstacles input { width: 100%; margin: 0; accent-color: #495d64; cursor: pointer; }
+.sim-obstacles input:disabled { cursor: default; }
+
+.sim-console {
+  --sim-viewport: #afb1bc;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(15rem, 1fr);
+  overflow: hidden;
+  border: 1px solid #dbdcd7;
+  border-radius: 9px;
+  background: var(--sim-viewport);
+}
+
+.sim-arena, .sim-camera {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.sim-arena {
+  aspect-ratio: 1.42;
+  background: var(--sim-viewport) url("./arena-poster.webp") center / contain no-repeat;
+}
+
+.sim-console canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#sim-arena {
+  touch-action: manipulation;
+}
+
+#interactive-simulation:is([data-state="idle"], [data-state="loading"]) #sim-arena {
+  cursor: crosshair;
+}
+
+#sim-arena:focus-visible {
+  outline: 3px solid #485960;
+  outline-offset: -4px;
+}
+
+.sim-camera h3 {
+  position: absolute;
+  z-index: 1;
+  top: 0.8rem;
+  left: 0.9rem;
+  color: #30322f;
+  font-size: 1.0625rem;
+  font-weight: 650;
+  pointer-events: none;
+}
+
+.sim-legend, .sim-key-hint {
+  position: absolute;
+  bottom: 0.7rem;
+  right: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.42rem;
+  padding: 0.32rem 0.58rem;
+  border-radius: 4px;
+  color: #30322f;
+  background: rgb(250 250 246 / 93%);
+  font-size: 0.8rem;
+  pointer-events: none;
+}
+
+.sim-trail-key { width: 1rem; border-top: 3px dotted #475956; }
+.sim-goal-key { width: 0.7rem; height: 0.7rem; margin-left: 0.45rem; border: 2px solid #ab531e; border-radius: 50%; }
+.sim-key-hint { display: none; }
+#interactive-simulation[data-state="idle"] #sim-arena:focus-visible ~ .sim-key-hint { display: block; }
+#interactive-simulation[data-state="idle"] #sim-arena:focus-visible ~ .sim-legend { visibility: hidden; }
+
+#sim-pending {
+  position: absolute;
+  width: 1.45rem;
+  height: 1.45rem;
+  transform: translate(-50%, -50%);
+  border: 2px solid #ba642d;
+  border-radius: 50%;
+  background: rgb(255 248 232 / 32%);
+  box-shadow: 0 0 0 2px rgb(250 250 246 / 90%);
+  pointer-events: none;
+}
+
+.sim-instruments {
+  display: flex;
+  flex-direction: column;
+}
+
+.sim-camera {
+  flex: 1 1 auto;
+  min-height: 9rem;
+  background: var(--sim-viewport) url("./robot-poster.webp") center / contain no-repeat;
+}
+
+.sim-readouts {
+  padding: 1rem 1.1rem;
+  border-top: 1px solid #dbdcd7;
+  background: #f9f9f7;
+}
+
+.sim-metrics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.65rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid #e1e2de;
+}
+
+.sim-metrics dt, .sim-config dt { color: #5a5d57; font-size: 0.875rem; }
+.sim-metrics dd {
+  margin-top: 0.17rem;
+  font-size: clamp(1.25rem, 2.3vw, 1.8rem);
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  font-variant-numeric: tabular-nums;
+}
+
+.sim-metrics small { color: #5a5d57; font-size: 0.8rem; font-weight: normal; }
+
+.sim-config {
+  display: grid;
+  gap: 0.28rem;
+  margin-top: 0.8rem;
+}
+
+.sim-config div { display: flex; justify-content: space-between; gap: 0.45rem; }
+.sim-config dd { font-size: 0.875rem; font-weight: 600; }
+
+.sim-toolbar {
+  grid-column: 1 / -1;
+  display: flex;
+  min-height: 3.62rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.5rem 0.9rem;
+  border-top: 1px solid #dbdcd7;
+  background: #fff;
+  font-size: 0.94rem;
+}
+
+.sim-actions { display: flex; flex: 0 0 auto; gap: 0.5rem; }
+.sim-actions button {
+  min-height: 2.5rem;
+  padding: 0.35rem 0.85rem;
+  border: 1px solid #d6d7d3;
+  border-radius: 5px;
+  color: #2d302c;
+  background: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.sim-actions button:hover:enabled { background: #f2f2ef; }
+.sim-actions button:disabled { opacity: 0.5; cursor: default; }
+#interactive-simulation :is(button, input):focus-visible { outline: 2px solid #495d64; outline-offset: 2px; }
+#interactive-simulation[data-state="collision"] #sim-status { color: #953e28; }
+
+@media (min-width: 940px) {
+  .sim-heading {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: end;
+  }
+  .sim-intro { grid-column: 2; }
+  .sim-obstacles { justify-self: end; }
+}
+
+@media (max-width: 760px) {
+  .sim-wrap { width: calc(100% - 1.75rem); }
+  #interactive-simulation { padding: 1.4rem 0 2rem; }
+  .sim-heading { margin-bottom: 1rem; }
+  .sim-console { grid-template-columns: minmax(0, 1fr); }
+  .sim-arena {
+    aspect-ratio: 1.25;
+    background-image: url("./arena-mobile-poster.webp");
+  }
+  .sim-instruments {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .sim-readouts { padding: 0.7rem; border-top-left-radius: 6px; }
+  .sim-metrics { padding-bottom: 0.55rem; }
+  .sim-config { margin-top: 0.55rem; }
+  .sim-metrics dt, .sim-config dt, .sim-config dd { font-size: 0.8rem; }
+  .sim-camera h3 { top: 0.48rem; left: 0.48rem; font-size: 0.9375rem; }
+  .sim-legend, .sim-key-hint { bottom: 0.4rem; right: 0.4rem; }
+}
