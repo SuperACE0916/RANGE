@@ -532,7 +532,7 @@
     </p>
   </div>
   <div class="range-simulation-video-grid is-single">
-    <video src="static/videos/simulation/long_traversal.mp4" width="3060" height="1080"
+    <video src="static/videos/simulation/long_traversal.mp4" width="2040" height="720"
            loop muted playsinline controls preload="none" aria-labelledby="long-distance-navigation-title"></video>
   </div>
 </section>
@@ -717,8 +717,6 @@
       const videos = allVideos.filter(function (video) {
         return !video.hasAttribute("data-no-autoplay");
       });
-      const galleryAutoplayVideos = videos.filter(video => galleryVideos.has(video));
-      const otherAutoplayVideos = videos.filter(video => !galleryVideos.has(video));
       const visibleState = new WeakMap();
       const maxAutoPlayVideos = 6;
       const maxAutoPlayRows = 2;
@@ -741,12 +739,12 @@
         });
       }
 
-      function selectVisibleRowVideos(candidates, getLayoutElement = video => video) {
+      function selectVisibleRowVideos() {
         const viewportHeight = window.innerHeight || document.documentElement.clientHeight;
         const centerY = viewportHeight / 2;
-        const visibleVideos = candidates
-          .filter(video => visibleState.get(video))
-          .map(video => ({ video, rect: getLayoutElement(video).getBoundingClientRect() }))
+        const visibleVideos = videos
+          .filter(video => !galleryVideos.has(video) && visibleState.get(video))
+          .map(video => ({ video, rect: video.getBoundingClientRect() }))
           .sort((a, b) => a.rect.top - b.rect.top);
 
         // The same set of videos can wrap into different rows at different widths.
@@ -766,7 +764,8 @@
         return rows
           .sort((a, b) => distanceFromCenter(a) - distanceFromCenter(b))
           .slice(0, maxAutoPlayRows)
-          .flatMap(row => row.videos);
+          .flatMap(row => row.videos)
+          .slice(0, maxAutoPlayVideos);
       }
 
       function syncPlaybackByPriority() {
@@ -774,11 +773,11 @@
           return;
         }
 
-        const otherPlaying = selectVisibleRowVideos(otherAutoplayVideos).slice(0, maxAutoPlayVideos);
-        // The gallery tiles stay in their grid rows when their videos zoom on hover.
-        const galleryPlaying = selectVisibleRowVideos(galleryAutoplayVideos, video => video.parentElement);
-        const playSet = new Set([...otherPlaying, ...galleryPlaying]);
+        const playSet = new Set(selectVisibleRowVideos());
         videos.forEach(function (video) {
+          if (galleryVideos.has(video) && visibleState.get(video)) {
+            playSet.add(video);
+          }
           if (!playSet.has(video) && !video.paused) {
             video.pause();
           }
