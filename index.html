@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <!-- <meta charset="utf-8"> -->
+  <meta charset="utf-8">
   <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
   <!-- Replace the content tag with appropriate information -->
   <!-- <meta name="FR-MHE Description" content="DESCRIPTION META TAG">
@@ -24,27 +24,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"> -->
 
 
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>RANGE: Risk-Aware Navigation with Velocity Gating and Memory Enhancement in Densely Cluttered Environments</title>
-  <link rel="icon" type="image/x-icon" href="static/images/SUCAS.jpg">
+  <link rel="icon" type="image/png" href="static/images/SUCAS.png">
   <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
-  rel="stylesheet">
+    rel="stylesheet" media="print" onload="this.media='all'">
 
   <link rel="stylesheet" href="static/css/bulma.min.css">
   <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
   <link rel="stylesheet" href="static/css/bulma-slider.min.css">
   <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
-  <link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css"
+    media="print" onload="this.media='all'">
   <link rel="stylesheet" href="static/css/index.css">
+  <link rel="stylesheet" href="static/simulation/simulation.css">
+  <script type="importmap">{"imports":{"three":"./static/simulation/vendor/three/three.module.min.js"}}</script>
+  <script defer src="static/simulation/simulation.js"></script>
 
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma-tooltip/dist/css/bulma-tooltip.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma-tooltip/dist/css/bulma-tooltip.min.css"
+    media="print" onload="this.media='all'">
 
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
   <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script src="static/js/bulma-carousel.min.js"></script>
-  <script src="static/js/bulma-slider.min.js"></script>
-  <script src="static/js/index.js"></script>
+  <script defer src="static/js/bulma-carousel.min.js"></script>
+  <script defer src="static/js/bulma-slider.min.js"></script>
+  <script defer src="static/js/index.js"></script>
   <script>
   MathJax = {
     tex: {
@@ -61,14 +64,10 @@
 </head>
 <body>
 
-
-
-
-
-<section class="hero is-fullheight hero-landing">
+<section class="hero is-fullheight hero-landing" id="publication">
   <div class="hero-video-wrap" aria-hidden="true">
-    <video playsinline muted loop preload="auto">
-      <source src="static/videos/RANGE_background_final_h264.mp4" type="video/mp4; codecs=avc1">
+    <video playsinline muted loop preload="none" poster="static/images/range-real-hero.webp">
+      <source src="static/videos/RANGE_Real_Background.mp4" type="video/mp4; codecs=avc1">
     </video>
   </div>
   <div class="hero-overlay"></div>
@@ -136,8 +135,8 @@
 
 <section class="hero is-fullheight hero-landing">
   <div class="hero-video-wrap" aria-hidden="true">
-    <video playsinline muted loop preload="auto">
-      <source src="static/videos/RANGE_dense_demo_h264.mp4" type="video/mp4; codecs=avc1">
+    <video playsinline muted loop preload="none" poster="static/images/range-isaac-hero.webp">
+      <source src="static/videos/RANGE_SIM_Background.mp4" type="video/mp4; codecs=avc1">
     </video>
   </div>
   <div class="hero-overlay"></div>
@@ -177,11 +176,11 @@
 <section class="hero is-small is-light range-top-videos">
   <div class="hero-body">
     <div class="container">
-      <div class="columns is-vcentered">
+      <div class="columns is-vcentered is-multiline">
         <div class="column is-6-desktop is-12-tablet has-text-centered">
           <h2 class="title is-3 range-top-videos-title">Real-World Experiment</h2>
-          <a class="publication-video youtube-video-button" href="https://youtu.be/z3VV9DqO5i8" target="_blank" rel="noopener noreferrer" aria-label="Watch Real-World Experiment on YouTube">
-            <img src="static/images/RANGE_real_youtube_cover.jpg" alt="Real-World Experiment">
+          <a class="publication-video youtube-video-button" href="https://www.youtube.com/watch?v=zBH7ewfwb74" target="_blank" rel="noopener noreferrer" aria-label="Watch Real-World Experiment on YouTube">
+            <img src="static/images/RANGE_real_youtube_cover.png" alt="Real-World Experiment" loading="lazy">
             <span class="youtube-play-button" aria-hidden="true">
               <i class="fab fa-youtube"></i>
             </span>
@@ -190,8 +189,8 @@
 
         <div class="column is-6-desktop is-12-tablet has-text-centered">
           <h2 class="title is-3 range-top-videos-title">Simulation Demo</h2>
-          <a class="publication-video youtube-video-button" href="https://youtu.be/wRzi2iiezXA" target="_blank" rel="noopener noreferrer" aria-label="Watch Simulation Demo on YouTube">
-            <img src="static/images/RANGE_sim_youtube_cover.jpg" alt="Simulation Demo">
+          <a class="publication-video youtube-video-button" href="https://www.youtube.com/watch?v=2Mw-sQCpth8" target="_blank" rel="noopener noreferrer" aria-label="Watch Simulation Demo on YouTube">
+            <img src="static/images/RANGE_sim_youtube_cover.png" alt="Simulation Demo" loading="lazy">
             <span class="youtube-play-button" aria-hidden="true">
               <i class="fab fa-youtube"></i>
             </span>
@@ -211,7 +210,24 @@
         <h2 class="title is-3">Abstract</h2>
         <div class="content has-text-justified" style="line-height: 1.7;">
           <p>
-            High-speed quadrupedal navigation in densely cluttered environments is challenging because limited reaction time, partial observability, perception latency, and sim-to-real discrepancies jointly amplify collision risk. Existing approaches typically improve agility or safety in isolation: they either remain overly conservative in cluttered scenes, or rely on instantaneous observations that are prone to excessive forward speed and blind-side collisions. We present <strong>RANGE</strong>, an integrated perception&ndash;locomotion framework that couples risk-aware speed regulation with short-horizon memory-based action correction. RANGE first introduces Risk-Aware Velocity Gating (RAVG), which estimates policy-conditioned future-state risk through nominal and perturbed action-space rollouts and converts the risk into an adaptive admissible-speed envelope. This encourages early deceleration in locally fragile configurations while preserving open-space agility. Second, a Memory-Enhanced Action Correction (MEC) module augments the RAVG-regulated agile policy with bounded residual actions conditioned on recent observation histories, mitigating side and rear collisions caused by occlusion, limited field of view, and rapid viewpoint changes. Third, a two-stage LiDAR-supervised fine-tuning strategy adapts a ResNet-18 depth-to-distance predictor from simulation to real-world ZED&nbsp;2i observations, reducing the average distance prediction error from 1.03&nbsp;m to 0.46&nbsp;m. Extensive simulation and real-world comparative experiments on a Unitree Go2 robot demonstrate that RANGE consistently improves both safety and traversal efficiency over strong baselines across dense static obstacles, dynamic obstacles, uneven outdoor terrain, and slippery indoor floors, while running fully onboard at 50&nbsp;Hz with a Jetson Orin NX.
+            High-speed quadrupedal navigation in densely cluttered environments is challenging because limited reaction
+            time, partial observability, perception latency, and sim-to-real discrepancies jointly amplify collision risk.
+            Existing approaches typically improve agility or safety in isolation: they either remain overly conservative
+            in cluttered scenes, or rely on instantaneous observations that are prone to excessive forward speed and
+            blind-side collisions. We present <strong>RANGE</strong>, an integrated perception&ndash;locomotion framework
+            that couples risk-aware speed regulation with short-horizon memory-based action correction. RANGE first
+            introduces Risk-Aware Velocity Gating (RAVG), which estimates policy-conditioned future-state risk through
+            nominal and perturbed action-space rollouts and converts the risk into an adaptive admissible-speed envelope.
+            This encourages early deceleration in locally fragile configurations while preserving open-space agility.
+            Second, a Memory-Enhanced Action Correction (MEC) module augments the RAVG-regulated agile policy with bounded
+            residual actions conditioned on recent observation histories, mitigating side and rear collisions caused by
+            occlusion, limited field of view, and rapid viewpoint changes. Third, a two-stage LiDAR-supervised fine-tuning
+            strategy adapts a ResNet-18 depth-to-distance predictor from simulation to real-world ZED&nbsp;2i observations,
+            reducing the average distance prediction error from 1.03&nbsp;m to 0.46&nbsp;m.
+            RANGE reached the goal in 96.2% of episodes in simulations with 32 obstacles and completed 47 of 50 trials in
+            a seven-method comparison on the Unitree Go2. Running fully onboard at 50&nbsp;Hz, RANGE completed 191 of 200
+            trials (95.5%) across 20 additional scenarios spanning static clutter, moving obstacles, and uneven terrain,
+            with a peak speed of 4.19&nbsp;m/s.
           </p>
         </div>
       </div>
@@ -227,704 +243,358 @@
 
 
 
-<!-- 1 -->
 
-<section class="hero is-small is-light">
+
+<section class="hero is-small is-light" id="real-world-experiments" aria-labelledby="real-world-title">
   <div class="hero-body">
     <div class="container">
-      <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2>
-
-      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
-        1. Basketball Court: Dense Static
-      </h3>
-
-      <div class="columns is-vcentered">
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_bastketball_court_static_1_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-        </div>
-
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_bastketball_court_static_2_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-        </div>
-
+      <h2 class="title is-3 has-text-centered mb-3" id="real-world-title">Real-World Experiments</h2>
+      <div class="range-gallery-callout">
+        <p class="range-gallery-intro has-text-centered">
+          We tested RANGE on the Unitree Go2 across <strong>36 indoor and outdoor scenarios</strong>, recording a peak
+          speed of <strong>4.19&nbsp;m/s</strong>. The videos below show the robot threading through dense clutter, changing
+          course to avoid moving obstacles, and navigating over uneven terrain and across slippery floors.
+        </p>
       </div>
-
-    </div>
-  </div>
-</section>
-
-
-
-<!-- 2 -->
-
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
-
-      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
-        2. Basketball Court: Dense Static and Dynamic
-      </h3>
-
-      <div class="columns is-vcentered">
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_bastketball_court_static_dynamic_1_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-        </div>
-
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_bastketball_court_static_dynamic_3_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-        </div>
-
-      </div>
-
-      <div class="columns is-vcentered" style="margin-top: 0.5rem;">
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_bastketball_court_static_dynamic_5_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-        </div>
-
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_bastketball_court_static_dynamic_2_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-<!-- 3 -->
-
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
-
-      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
-        3. Forest: Uneven Outdoor Terrains
-      </h3>
-
-      <div class="columns is-vcentered">
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_forest_static_1_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-        </div>
-
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_forest_static_2_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-        </div>
-
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-<!-- 4 -->
-
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
-
-      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
-        4. Grass Paver: Dense Static
-      </h3>
-
-      <div class="columns is-vcentered">
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_grass_static_1_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-        </div>
-
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_grass_static_2_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-        </div>
-
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-<!-- 5 -->
-
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
-
-      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
-        5. Slippery Floor: Dynamic Yoga Ball
-      </h3>
-
-      <div class="columns is-vcentered">
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls preload="metadata" style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_slippery_floor_1_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-        </div>
-
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls preload="metadata" style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_slippery_floor_2_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-        </div>
-
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-
-<!-- 6 -->
-
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
-
-      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
-        6. Comparative Test I: Dense Static
-      </h3>
-
-      <div class="columns is-vcentered">
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_1_1_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">RANGE: Success</p>
-        </div>
-
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_1_2_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Success</p>
-        </div>
-
-      </div>
-
-      <div class="columns is-vcentered" style="margin-top: 0.5rem;">
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_1_3_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">Agile: Collision</p>
-        </div>
-
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_1_4_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">ABS: Collision</p>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-
-
-<!-- 7 -->
- 
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
-
-      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
-        7. Comparative Test II: Large-scale static barrier
-      </h3>
-
-      <div class="columns is-vcentered">
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_3_1_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">RANGE: Success</p>
-        </div>
-
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_3_2_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Success</p>
-        </div>
-
-      </div>
-
-      <div class="columns is-vcentered" style="margin-top: 0.5rem;">
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_3_3_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">Agile: Collision</p>
-        </div>
-
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_3_4_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">ABS: Collision</p>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-
-
-<!-- 8 -->
- 
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
-
-      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
-        8. Comparative Test III: Dynamic Yoga Ball
-      </h3>
-
-      <div class="columns is-vcentered">
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_7_1_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">RANGE: Success</p>
-        </div>
-
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_7_2_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Collision</p>
-        </div>
-
-      </div>
-
-      <div class="columns is-vcentered" style="margin-top: 0.5rem;">
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_7_3_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">Agile: Collision</p>
-        </div>
-
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_7_4_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">ABS: Collision</p>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-
-<!-- 9 -->
- 
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
-
-      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
-        9. Comparative Test IV: Dense Static
-      </h3>
-
-      <div class="columns is-vcentered">
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_8_1_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">RANGE: Success</p>
-        </div>
-
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_8_2_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Success</p>
-        </div>
-
-      </div>
-
-      <div class="columns is-vcentered" style="margin-top: 0.5rem;">
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_8_3_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">Agile: Collision</p>
-        </div>
-
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_8_4_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">ABS: Collision</p>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-
-
-
-
-
-<!-- 10 -->
- 
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
-
-      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
-        10. Comparative Test V: Dense Static and Dynamic
-      </h3>
-
-      <div class="columns is-vcentered">
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_2_1_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Success</p>
-        </div>
-
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_2_2_h264_fix.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Collision</p>
-        </div>
-
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-
-<!-- 11 -->
- 
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
-
-      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
-        11. Comparative Test VI: Dense Static and Dynamic
-      </h3>
-
-      <div class="columns is-vcentered">
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_4_1_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Success</p>
-        </div>
-
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_4_2_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Collision</p>
-        </div>
-
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-<!-- 12 -->
- 
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
-
-      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
-        12. Comparative Test VII: Uneven Outdoor Terrains
-      </h3>
-
-      <div class="columns is-vcentered">
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_5_1_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Success</p>
-        </div>
-
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_5_2_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Success</p>
-        </div>
-
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-
-<!-- 13 -->
- 
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Real-World Experiments</h2> -->
-
-      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
-        13. Comparative Test VIII: Dense Static
-      </h3>
-
-      <div class="columns is-vcentered">
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_6_1_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">RANGE: Success</p>
-        </div>
-
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_6_2_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">RANGE: Success</p>
-        </div>
-
-      </div>
-
-      <div class="columns is-vcentered" style="margin-top: 0.5rem;">
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_6_3_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Success</p>
-        </div>
-
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_6_4_h264.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: Success</p>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-
-<!-- 14 -->
- 
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <h2 class="title is-3" style="margin-left: 0rem;">Simulation Experiments</h2>
-
-      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
-        14. Comparative Test I: Extremely Dense Static
-      </h3>
-
-      <div class="columns is-vcentered">
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_9_1.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">RANGE: 27 / 3 / 0 </p>
-        </div>
-
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_9_2.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: 20 / 10 / 0</p>
-        </div>
-
-      </div>
-
-      <div class="columns is-vcentered" style="margin-top: 0.5rem;">
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_9_3.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">Agile: 11 / 16 / 3</p>
-        </div>
-
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_9_4.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">ABS: 2 / 6 / 22</p>
-        </div>
-      </div>
-
-      <p style="margin-top: -0.4rem; margin-bottom: 0.9rem; font-size: 0.95rem; color: #6b7280;">
-        *Note: a / b / c = Reach / Collision / Time out
+      <ul class="range-gallery" role="list" aria-label="Real-world experiment videos">
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/1.mp4" poster="static/videos/real-world/1.webp"
+            aria-label="Real-world experiment video 1"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/2.mp4" poster="static/videos/real-world/2.webp"
+            aria-label="Real-world experiment video 2"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/3.mp4" poster="static/videos/real-world/3.webp"
+            aria-label="Real-world experiment video 3"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/4.mp4" poster="static/videos/real-world/4.webp"
+            aria-label="Real-world experiment video 4"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/5.mp4" poster="static/videos/real-world/5.webp"
+            aria-label="Real-world experiment video 5"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/6.mp4" poster="static/videos/real-world/6.webp"
+            aria-label="Real-world experiment video 6"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/7.mp4" poster="static/videos/real-world/7.webp"
+            aria-label="Real-world experiment video 7"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/8.mp4" poster="static/videos/real-world/8.webp"
+            aria-label="Real-world experiment video 8"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/9.mp4" poster="static/videos/real-world/9.webp"
+            aria-label="Real-world experiment video 9"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/10.mp4" poster="static/videos/real-world/10.webp"
+            aria-label="Real-world experiment video 10"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/11.mp4" poster="static/videos/real-world/11.webp"
+            aria-label="Real-world experiment video 11"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/12.mp4" poster="static/videos/real-world/12.webp"
+            aria-label="Real-world experiment video 12"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/13.mp4" poster="static/videos/real-world/13.webp"
+            aria-label="Real-world experiment video 13"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/14.mp4" poster="static/videos/real-world/14.webp"
+            aria-label="Real-world experiment video 14"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/15.mp4" poster="static/videos/real-world/15.webp"
+            aria-label="Real-world experiment video 15"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/16.mp4" poster="static/videos/real-world/16.webp"
+            aria-label="Real-world experiment video 16"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/17.mp4" poster="static/videos/real-world/17.webp"
+            aria-label="Real-world experiment video 17"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/18.mp4" poster="static/videos/real-world/18.webp"
+            aria-label="Real-world experiment video 18"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/19.mp4" poster="static/videos/real-world/19.webp"
+            aria-label="Real-world experiment video 19"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/20.mp4" poster="static/videos/real-world/20.webp"
+            aria-label="Real-world experiment video 20"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/21.mp4" poster="static/videos/real-world/21.webp"
+            aria-label="Real-world experiment video 21"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/22.mp4" poster="static/videos/real-world/22.webp"
+            aria-label="Real-world experiment video 22"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/23.mp4" poster="static/videos/real-world/23.webp"
+            aria-label="Real-world experiment video 23"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/24.mp4" poster="static/videos/real-world/24.webp"
+            aria-label="Real-world experiment video 24"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/25.mp4" poster="static/videos/real-world/25.webp"
+            aria-label="Real-world experiment video 25"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/26.mp4" poster="static/videos/real-world/26.webp"
+            aria-label="Real-world experiment video 26"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/27.mp4" poster="static/videos/real-world/27.webp"
+            aria-label="Real-world experiment video 27"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/28.mp4" poster="static/videos/real-world/28.webp"
+            aria-label="Real-world experiment video 28"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/29.mp4" poster="static/videos/real-world/29.webp"
+            aria-label="Real-world experiment video 29"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/30.mp4" poster="static/videos/real-world/30.webp"
+            aria-label="Real-world experiment video 30"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/31.mp4" poster="static/videos/real-world/31.webp"
+            aria-label="Real-world experiment video 31"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/32.mp4" poster="static/videos/real-world/32.webp"
+            aria-label="Real-world experiment video 32"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/33.mp4" poster="static/videos/real-world/33.webp"
+            aria-label="Real-world experiment video 33"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/34.mp4" poster="static/videos/real-world/34.webp"
+            aria-label="Real-world experiment video 34"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/35.mp4" poster="static/videos/real-world/35.webp"
+            aria-label="Real-world experiment video 35"></video>
+        </li>
+        <li tabindex="0">
+          <video muted loop playsinline preload="none"
+            src="static/videos/real-world/36.mp4" poster="static/videos/real-world/36.webp"
+            aria-label="Real-world experiment video 36"></video>
+        </li>
+      </ul>
+      <p class="mt-4" role="note">
+        For real-world comparisons with baseline methods, see the
+        <a href="https://www.youtube.com/watch?v=zBH7ewfwb74" target="_blank" rel="noopener noreferrer">Real-World Experiment video on YouTube</a>.
       </p>
-
-
     </div>
   </div>
 </section>
 
-
-
-
-<!-- 15 -->
- 
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <!-- <h2 class="title is-3" style="margin-left: 0rem;">Simulation Experiments</h2> -->
-
-      <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
-        15. Comparative Test II: Generally Dense Static
-      </h3>
-
-      <div class="columns is-vcentered">
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_10_1.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">RANGE: 30 / 0 / 0 </p>
-        </div>
-
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_10_2.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">RANG: 28 / 2 / 0</p>
-        </div>
-
+<section id="interactive-simulation" aria-labelledby="simulation-title">
+  <div class="sim-wrap">
+    <header class="sim-heading">
+      <div class="sim-intro">
+        <h2 id="simulation-title">Interactive Simulation</h2>
+        <p>Click or tap open floor to set Go2’s goal.</p>
       </div>
-
-      <div class="columns is-vcentered" style="margin-top: 0.5rem;">
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_10_3.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">Agile: 19 / 9 / 2</p>
+      <div class="sim-obstacles">
+        <div class="sim-obstacle-label">
+          <label for="sim-obstacles">Obstacles <span class="sim-obstacle-range">20–40</span></label>
+          <output id="sim-obstacle-count" for="sim-obstacles">40</output>
         </div>
-
-        <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
-            <source src="static/videos/RANGE_comparative_test_10_4.mp4" type="video/mp4; codecs=avc1">
-            Your browser does not support the video tag.
-          </video>
-          <p style="margin-top: 0.5rem; font-weight: 600;">ABS: 4 / 4 / 22</p>
+        <input type="range" id="sim-obstacles" min="20" max="40" step="1" value="40" autocomplete="off" disabled>
+      </div>
+    </header>
+    <div class="sim-console">
+      <div class="sim-arena">
+        <canvas id="sim-arena" tabindex="0" aria-label="Go2 navigation arena" aria-describedby="sim-keys"></canvas>
+        <span id="sim-pending" hidden aria-hidden="true"></span>
+        <div class="sim-legend" aria-hidden="true"><span class="sim-trail-key"></span> Path <span class="sim-goal-key"></span> Goal</div>
+        <p id="sim-keys" class="sim-key-hint">Use the arrow keys to aim and Enter to set a goal.</p>
+      </div>
+      <aside class="sim-instruments" aria-label="Robot camera and telemetry">
+        <div class="sim-camera">
+          <h3>Go2 close-up</h3>
+          <canvas id="sim-robot" aria-label="Close-up of the simulated Go2"></canvas>
+        </div>
+        <div class="sim-readouts">
+          <dl class="sim-metrics">
+            <div><dt>Goal distance</dt><dd><span id="sim-distance">—</span> <small>m</small></dd></div>
+            <div><dt>Speed</dt><dd><span id="sim-speed">—</span> <small>m/s</small></dd></div>
+          </dl>
+          <dl class="sim-config">
+            <div><dt>Physics</dt><dd>MuJoCo</dd></div>
+            <div><dt>Policy</dt><dd>RANGE</dd></div>
+          </dl>
+        </div>
+      </aside>
+      <div class="sim-toolbar">
+        <p id="sim-status" role="status">Loading MuJoCo…</p>
+        <div class="sim-actions">
+          <button type="button" id="sim-new-layout" hidden disabled>New Layout</button>
+          <button type="button" id="sim-reset" hidden disabled>Reset</button>
+          <button type="button" id="sim-retry" hidden>Retry</button>
         </div>
       </div>
-
-      <p style="margin-top: -0.4rem; margin-bottom: 0.9rem; font-size: 0.95rem; color: #6b7280;">
-        *Note: a / b / c = Reach / Collision / Time out
-      </p>
-
     </div>
+    <noscript>Enable JavaScript to run the interactive simulation.</noscript>
   </div>
 </section>
 
+<section class="range-simulation-videos" id="simulation-videos" aria-labelledby="simulation-videos-title">
+  <h2 class="title is-3 has-text-centered mb-3" id="simulation-videos-title">Obstacle Avoidance in Simulation</h2>
+  <div class="range-gallery-callout">
+    <p class="range-gallery-intro has-text-centered">
+      RANGE weaves through narrow gaps in simulated layouts with <strong>15, 30, and 45 cylindrical obstacles</strong>.
+    </p>
+  </div>
+  <div class="range-simulation-video-grid">
+    <figure>
+      <video src="static/videos/simulation/normal_15.mp4" width="868" height="480"
+             loop muted playsinline controls preload="none" aria-labelledby="sim-video-15-label"></video>
+      <figcaption id="sim-video-15-label">15 obstacles</figcaption>
+    </figure>
+    <figure>
+      <video src="static/videos/simulation/normal_30.mp4" width="868" height="480"
+             loop muted playsinline controls preload="none" aria-labelledby="sim-video-30-label"></video>
+      <figcaption id="sim-video-30-label">30 obstacles</figcaption>
+    </figure>
+    <figure>
+      <video src="static/videos/simulation/normal_45.mp4" width="868" height="480"
+             loop muted playsinline controls preload="none" aria-labelledby="sim-video-45-label"></video>
+      <figcaption id="sim-video-45-label">45 obstacles</figcaption>
+    </figure>
+  </div>
+</section>
 
+<section class="range-simulation-videos" id="long-distance-navigation" aria-labelledby="long-distance-navigation-title">
+  <h2 class="title is-3 has-text-centered mb-3" id="long-distance-navigation-title">Long-Distance Navigation in Dense Clutter</h2>
+  <div class="range-gallery-callout">
+    <p class="range-gallery-intro has-text-centered">
+      An overhead view follows RANGE through a <strong>33 &times; 11&nbsp;m</strong> simulated arena with up to
+      <strong>140 cylindrical obstacles</strong>.
+    </p>
+  </div>
+  <div class="range-simulation-video-grid is-single">
+    <video src="static/videos/simulation/long_traversal.mp4" width="3060" height="1080"
+           loop muted playsinline controls preload="none" aria-labelledby="long-distance-navigation-title"></video>
+  </div>
+</section>
+
+<section class="range-simulation-videos" id="mixed-obstacle-navigation" aria-labelledby="mixed-obstacle-navigation-title">
+  <h2 class="title is-3 has-text-centered mb-3" id="mixed-obstacle-navigation-title">Navigation Through Mixed Obstacles</h2>
+  <div class="range-gallery-callout">
+    <p class="range-gallery-intro has-text-centered">
+      RANGE navigates simulated layouts with <strong>20, 40, and 60 obstacles</strong>, including cylinders,
+      standard chairs, office chairs, stools, cones, human figures, trees, vases, and A-frame signs. The robot adjusts
+      its path to line up with successive gaps that differ in width and approach angle.
+    </p>
+  </div>
+  <div class="range-simulation-video-grid">
+    <figure>
+      <video src="static/videos/simulation/types_20.mp4" width="868" height="480"
+             loop muted playsinline controls preload="none" aria-labelledby="mixed-video-20-label"></video>
+      <figcaption id="mixed-video-20-label">20 obstacles</figcaption>
+    </figure>
+    <figure>
+      <video src="static/videos/simulation/types_40.mp4" width="868" height="480"
+             loop muted playsinline controls preload="none" aria-labelledby="mixed-video-40-label"></video>
+      <figcaption id="mixed-video-40-label">40 obstacles</figcaption>
+    </figure>
+    <figure>
+      <video src="static/videos/simulation/types_60.mp4" width="868" height="480"
+             loop muted playsinline controls preload="none" aria-labelledby="mixed-video-60-label"></video>
+      <figcaption id="mixed-video-60-label">60 obstacles</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="range-perception-training" id="perception-training" aria-labelledby="perception-training-title">
+  <h2 class="title is-3 has-text-centered" id="perception-training-title">Perception Data Collection</h2>
+  <div class="range-perception-video-grid">
+    <figure>
+      <video src="static/videos/perception/data_collection_Sim.mp4" width="2560" height="1440"
+             loop muted playsinline controls preload="none" aria-labelledby="perception-sim-label"></video>
+      <figcaption id="perception-sim-label">Simulation</figcaption>
+    </figure>
+    <figure>
+      <video src="static/videos/perception/data_collection_Real.mp4" width="1920" height="1080"
+             loop muted playsinline controls preload="none" aria-labelledby="perception-real-label"></video>
+      <figcaption id="perception-real-label">Real robot</figcaption>
+    </figure>
+  </div>
+</section>
 
 <!-- 16 -->
- 
-<section class="hero is-small is-light">
+
+<section class="hero is-small is-light range-failure-cases">
   <div class="hero-body">
     <div class="container">
-      <h2 class="title is-3" style="margin-left: 0rem;">Failure Cases</h2>
-<!-- 
+      <h2 class="title is-3 has-text-centered">Failure Cases</h2>
+<!--
       <h3 class="title is-4" style="margin-left: 0rem; margin-top: 1.5rem; margin-bottom: 1rem;">
         15. Comparative Test II: Generally Dense Static
       </h3> -->
 
-      <div class="columns is-vcentered">
+      <div class="columns is-vcentered is-multiline">
         <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
+          <video loop muted playsinline controls preload="none" style="width:100%; height:auto;">
             <source src="static/videos/Failure_case_1.mp4" type="video/mp4; codecs=avc1">
             Your browser does not support the video tag.
           </video>
@@ -932,7 +602,7 @@
         </div>
 
         <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
+          <video loop muted playsinline controls preload="none" style="width:100%; height:auto;">
             <source src="static/videos/Failure_case_4.mp4" type="video/mp4; codecs=avc1">
             Your browser does not support the video tag.
           </video>
@@ -941,9 +611,9 @@
 
       </div>
 
-      <div class="columns is-vcentered" style="margin-top: 0.5rem;">
+      <div class="columns is-vcentered is-multiline" style="margin-top: -0.5rem;">
         <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
+          <video loop muted playsinline controls preload="none" style="width:100%; height:auto;">
             <source src="static/videos/Failure_case_3.mp4" type="video/mp4; codecs=avc1">
             Your browser does not support the video tag.
           </video>
@@ -951,7 +621,7 @@
         </div>
 
         <div class="column is-6-desktop is-12-tablet has-text-centered">
-          <video loop muted playsinline controls style="width:100%; height:auto;">
+          <video loop muted playsinline controls preload="none" style="width:100%; height:auto;">
             <source src="static/videos/Failure_case_2.mp4" type="video/mp4; codecs=avc1">
             Your browser does not support the video tag.
           </video>
@@ -973,6 +643,27 @@
 
 
 
+
+<section class="hero is-small is-light" id="method" aria-labelledby="method-title">
+  <div class="hero-body">
+    <div class="container">
+      <h2 class="title is-3 has-text-centered mb-3" id="method-title">Method</h2>
+      <div class="range-gallery-callout">
+        <p class="range-gallery-intro has-text-centered">
+          RANGE estimates <strong>11 frontal obstacle distances</strong> from depth images.
+          <strong>Risk-Aware Velocity Gating (RAVG)</strong> shapes the training reward to encourage the policy to slow
+          in high-risk areas and choose lower-risk paths. <strong>Memory-Enhanced Action Correction (MEC)</strong>
+          uses recent observations to refine the policy's joint commands.
+        </p>
+      </div>
+      <figure class="image">
+        <img src="static/images/overall_flowchart_revise.png" width="5781" height="1940"
+          loading="lazy" decoding="async"
+          alt="RANGE architecture with risk-aware velocity gating, depth-based distance prediction, and memory-enhanced action correction.">
+      </figure>
+    </div>
+  </div>
+</section>
 
 <!--BibTex citation -->
   <!-- <section class="section" id="BibTeX">
@@ -1003,7 +694,7 @@
 </footer>
 
 <!-- Statcounter tracking code -->
-  
+
 <!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
 
     <!-- End of Statcounter Code -->
@@ -1014,11 +705,21 @@
         return;
       }
 
+      const galleryVideos = new Set(document.querySelectorAll(".range-gallery video"));
+      const limitGalleryMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (limitGalleryMotion || navigator.connection?.saveData) {
+        galleryVideos.forEach(function (video) {
+          video.controls = true;
+          video.setAttribute("data-no-autoplay", "");
+        });
+      }
+
       const videos = allVideos.filter(function (video) {
         return !video.hasAttribute("data-no-autoplay");
       });
       const visibleState = new WeakMap();
-      const maxAutoPlayVideos = 4;
+      const maxAutoPlayVideos = 6;
+      const maxAutoPlayRows = 2;
       const visibilityThreshold = 0.25;
       const hasObserver = videos.length && "IntersectionObserver" in window;
       let ticking = false;
@@ -1030,19 +731,6 @@
         }
       }
 
-      function updateVideoPlayback(video, shouldPlay) {
-        if (shouldPlay) {
-          if (video.paused) {
-            safePlay(video);
-          }
-          return;
-        }
-
-        if (!video.paused) {
-          video.pause();
-        }
-      }
-
       function pauseAllVideos() {
         allVideos.forEach(function (video) {
           if (!video.paused) {
@@ -1051,17 +739,33 @@
         });
       }
 
-      function getDistanceToViewportCenter(video) {
-        const rect = video.getBoundingClientRect();
-        const viewportWidth = window.innerWidth || document.documentElement.clientWidth;
+      function selectVisibleRowVideos() {
         const viewportHeight = window.innerHeight || document.documentElement.clientHeight;
-        const centerX = viewportWidth / 2;
         const centerY = viewportHeight / 2;
-        const videoCenterX = rect.left + rect.width / 2;
-        const videoCenterY = rect.top + rect.height / 2;
-        const dx = videoCenterX - centerX;
-        const dy = videoCenterY - centerY;
-        return Math.sqrt(dx * dx + dy * dy);
+        const visibleVideos = videos
+          .filter(video => !galleryVideos.has(video) && visibleState.get(video))
+          .map(video => ({ video, rect: video.getBoundingClientRect() }))
+          .sort((a, b) => a.rect.top - b.rect.top);
+
+        // The same set of videos can wrap into different rows at different widths.
+        const rows = [];
+        for (const { video, rect } of visibleVideos) {
+          const row = rows[rows.length - 1];
+          if (row && rect.top < row.overlapBottom) {
+            row.videos.push(video);
+            row.bottom = Math.max(row.bottom, rect.bottom);
+            row.overlapBottom = Math.min(row.overlapBottom, rect.bottom);
+          } else {
+            rows.push({ top: rect.top, bottom: rect.bottom, overlapBottom: rect.bottom, videos: [video] });
+          }
+        }
+
+        const distanceFromCenter = row => Math.abs((row.top + row.bottom) / 2 - centerY);
+        return rows
+          .sort((a, b) => distanceFromCenter(a) - distanceFromCenter(b))
+          .slice(0, maxAutoPlayRows)
+          .flatMap(row => row.videos)
+          .slice(0, maxAutoPlayVideos);
       }
 
       function syncPlaybackByPriority() {
@@ -1069,17 +773,19 @@
           return;
         }
 
-        const rankedVisibleVideos = videos
-          .filter(function (video) {
-            return Boolean(visibleState.get(video));
-          })
-          .sort(function (a, b) {
-            return getDistanceToViewportCenter(a) - getDistanceToViewportCenter(b);
-          });
-
-        const playSet = new Set(rankedVisibleVideos.slice(0, maxAutoPlayVideos));
+        const playSet = new Set(selectVisibleRowVideos());
         videos.forEach(function (video) {
-          updateVideoPlayback(video, playSet.has(video));
+          if (galleryVideos.has(video) && visibleState.get(video)) {
+            playSet.add(video);
+          }
+          if (!playSet.has(video) && !video.paused) {
+            video.pause();
+          }
+        });
+        playSet.forEach(function (video) {
+          if (video.paused) {
+            safePlay(video);
+          }
         });
       }
 

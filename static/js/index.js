@@ -29,16 +29,6 @@ window.HELP_IMPROVE_VIDEOJS = false;
         heroVideo.classList.add('is-ready');
       };
 
-      heroVideo.setAttribute('preload', 'auto');
-
-      // Try starting playback on local file pages where autoplay can be picky.
-      if (typeof heroVideo.play === 'function') {
-        var playPromise = heroVideo.play();
-        if (playPromise && typeof playPromise.catch === 'function') {
-          playPromise.catch(function() {});
-        }
-      }
-
       if (heroVideo.readyState >= 2) {
         showVideo();
         return;
