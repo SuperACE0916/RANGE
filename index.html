@@ -717,6 +717,8 @@
       const videos = allVideos.filter(function (video) {
         return !video.hasAttribute("data-no-autoplay");
       });
+      const galleryAutoplayVideos = videos.filter(video => galleryVideos.has(video));
+      const otherAutoplayVideos = videos.filter(video => !galleryVideos.has(video));
       const visibleState = new WeakMap();
       const maxAutoPlayVideos = 6;
       const maxAutoPlayRows = 2;
@@ -739,12 +741,12 @@
         });
       }
 
-      function selectVisibleRowVideos() {
+      function selectVisibleRowVideos(candidates, getLayoutElement = video => video) {
         const viewportHeight = window.innerHeight || document.documentElement.clientHeight;
         const centerY = viewportHeight / 2;
-        const visibleVideos = videos
-          .filter(video => !galleryVideos.has(video) && visibleState.get(video))
-          .map(video => ({ video, rect: video.getBoundingClientRect() }))
+        const visibleVideos = candidates
+          .filter(video => visibleState.get(video))
+          .map(video => ({ video, rect: getLayoutElement(video).getBoundingClientRect() }))
           .sort((a, b) => a.rect.top - b.rect.top);
 
         // The same set of videos can wrap into different rows at different widths.
@@ -764,8 +766,7 @@
         return rows
           .sort((a, b) => distanceFromCenter(a) - distanceFromCenter(b))
           .slice(0, maxAutoPlayRows)
-          .flatMap(row => row.videos)
-          .slice(0, maxAutoPlayVideos);
+          .flatMap(row => row.videos);
       }
 
       function syncPlaybackByPriority() {
@@ -773,11 +774,11 @@
           return;
         }
 
-        const playSet = new Set(selectVisibleRowVideos());
+        const otherPlaying = selectVisibleRowVideos(otherAutoplayVideos).slice(0, maxAutoPlayVideos);
+        // The gallery tiles stay in their grid rows when their videos zoom on hover.
+        const galleryPlaying = selectVisibleRowVideos(galleryAutoplayVideos, video => video.parentElement);
+        const playSet = new Set([...otherPlaying, ...galleryPlaying]);
         videos.forEach(function (video) {
-          if (galleryVideos.has(video) && visibleState.get(video)) {
-            playSet.add(video);
-          }
           if (!playSet.has(video) && !video.paused) {
             video.pause();
           }
